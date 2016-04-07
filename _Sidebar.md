@@ -5,4 +5,5 @@
     * [Authorization Code (3-legged) Tutorial](./oauth-authorization-code.html)
     * [Client Credentials (2-legged) Tutorial](./oauth-client-credentials.html)
     * [Implicit (2-legged) Tutorial](./oauth-implicit.html)
-* [SmartMessaging API](./smart-messaging.html)
+* APIs
+    * [SmartMessaging API](./smart-messaging.html)
