@@ -18,7 +18,7 @@
                     * [Client Credentials](./oauth-client-credentials.html)
                     * [Implicit](./oauth-implicit.html)
     * API DOC
-        * [Oauth2](./http://htmlpreview.github.com/?https://raw.githubusercontent.com/wiki/piotrpalach/docs-api/API_docs_oauth2.html) 
+        * [Oauth2](http://htmlpreview.github.com/?https://raw.githubusercontent.com/wiki/piotrpalach/docs-api/API_docs_oauth2.html) 
         * Messaging
         * Voice
     
