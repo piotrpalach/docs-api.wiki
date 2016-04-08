@@ -99,6 +99,5 @@ Used for revoking an access token.
 
 * **GET** *(secured)*: Used for revoking an access token.
 
-
-[HTML version](./html/oauth2.html)
+<a href="./oauth2.html" target="_blank">[HTML version]</a>
 
