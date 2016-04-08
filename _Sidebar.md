@@ -18,7 +18,7 @@
                     * [Client Credentials](./oauth-client-credentials.html)
                     * [Implicit](./oauth-implicit.html)
     * API DOC
-        * <a href="http://htmlpreview.github.com/?https://raw.githubusercontent.com/wiki/piotrpalach/docs-api/API_docs/oauth2.html" target="_blank">OAuth2</a> 
+        * <a href="https://cdn.rawgit.com/wiki/piotrpalach/docs-api/API_docs/oauth2.html" target="_blank">OAuth2</a> 
         * Messaging
         * Voice
     
