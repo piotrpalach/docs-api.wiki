@@ -3,20 +3,20 @@
 * RESTful API Services
     * Product Overview
         * Smart SMS
-            * [SmartMessaging API](./smart-messaging.html)
+            * [Description](./smart-messaging.html)
     * Guides
         * [What is REST](./rest-overview.html)
         * Authentication
             * ClientId
                 * Overview
-                * Where can I find my CientId (Naming: maybe ServiceKey?)
+                * Where can I find my ClientId? 
             * OAuth 2
                 * [Overview](./oauth-overview.html)
                 * [Scopes] (./oauth-scopes.html)
                 * Grants
-                    * [Authorization Code (3-legged) Tutorial](./oauth-authorization-code.html)
-                    * [Client Credentials (2-legged) Tutorial](./oauth-client-credentials.html)
-                    * [Implicit (2-legged) Tutorial](./oauth-implicit.html)
+                    * [Authorization Code](./oauth-authorization-code.html)
+                    * [Client Credentials](./oauth-client-credentials.html)
+                    * [Implicit](./oauth-implicit.html)
     * API DOC
         * [Oauth2](./oauth2.html) 
         * Messaging
