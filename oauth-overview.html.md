@@ -102,4 +102,4 @@ Used for revoking an access token.
 
 [HTML version](./html/oauth2.html)
 
-[HTML version2](/oauth2.html/)
+[HTML version2](oauth2.html/)
